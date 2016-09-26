@@ -5,7 +5,7 @@ This goes without saying, but user data should not be cached. If you tell CloudF
 
 Make sure you read this article thoroughly and understand what you are doing. 
 
-# What's the problem
+# What's the problem?
 Out of the box, CloudFlare will only cache your static assets (e.g.: images, css, JS) and not your web pages. This is to avoid accidentally caching dynamic content and breaking the site for visitors to the site.
 
 # Step 1 - Configure SilverStripe to output the `Cache-Control` header
@@ -34,7 +34,7 @@ public function init() {
 }
 ```
 
-## What about dynamic page?
+## What about dynamic pages?
 
 SilverStripe is actually pretty smart about this. If your controller outputs a SilverStripe Form object, SilverStripe will automatically set your Cache-Control header to disallow caching. This means you don't have to worry about your login form or your contact form getting cached.
 
